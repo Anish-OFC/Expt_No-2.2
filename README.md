@@ -48,7 +48,7 @@ To create the given 3D solid model from its isometric drawing using Autodesk Fus
 
 ## SKETCHES
 
-![Ex. 2.2 isometric model view by Anish](assets/ex-2.2-isometric-view.png)
+![Ex. 2.2 isometric model view by Anish](assets/fusion-model-view.png)
 
 ## OUTPUT
 
@@ -59,3 +59,4 @@ To create the given 3D solid model from its isometric drawing using Autodesk Fus
 ## RESULT
 
 Thus, the given 3D model was created and drafted using Autodesk Fusion 360.
+
